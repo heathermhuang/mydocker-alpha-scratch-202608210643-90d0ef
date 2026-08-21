@@ -1,0 +1,8 @@
+{
+  "name": "mydocker-alpha-scratch",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
